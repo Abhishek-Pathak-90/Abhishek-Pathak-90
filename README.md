@@ -6,7 +6,7 @@ A lot of that work ends up as software, and most of it is open.
 
 ## Accel-Toolkit
 
-[Accel-Toolkit](https://github.com/Accel-Toolkit) is the GitHub organization where I publish free, open-source codes for accelerator design and beam simulation. They are free for anyone in the accelerator community to use.
+[Accel-Toolkit](https://github.com/Accel-Toolkit) is the GitHub organization where I publish free, open-source codes for accelerator design and beam simulation.
 
 **[HELIX](https://github.com/Accel-Toolkit/HELIX)** is a toolkit for simulating, matching and optimizing hadron linacs. It puts an envelope solver and a particle-in-cell tracker with 3-D space charge in one workflow, reads TraceWin-style lattices, and has a PyQt6 workbench. [Documentation](https://accel-toolkit.github.io/HELIX/).
 
