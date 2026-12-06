@@ -2,15 +2,19 @@
 
 I'm an associate scientist at Fermilab and the lab's accelerator physics sub-project manager for PIP-II. I work on the superconducting linac and its beam transfer line, mostly on how high-intensity beams behave as they move through the machine and how beam optics and space charge affect beam quality.
 
-A lot of that work ends up as software. The public pieces live here and in the [Accel-Toolkit](https://github.com/Accel-Toolkit) organization.
+A lot of that work ends up as software, and most of it is open.
 
-## Projects
+## Accel-Toolkit
+
+[Accel-Toolkit](https://github.com/Accel-Toolkit) is the GitHub organization where I publish free, open-source codes for accelerator design and beam simulation. Anyone working on accelerators can use them, and contributions are welcome.
 
 **[HELIX](https://github.com/Accel-Toolkit/HELIX)** is a toolkit for simulating, matching and optimizing hadron linacs. It puts an envelope solver and a particle-in-cell tracker with 3-D space charge in one workflow, reads TraceWin-style lattices, and has a PyQt6 workbench. [Documentation](https://accel-toolkit.github.io/HELIX/).
 
 **[lattix](https://github.com/Accel-Toolkit/lattix)** translates accelerator lattices between simulation codes (TraceWin, MAD-X, Elegant, IMPACT-Z and others) and reports what each conversion kept, approximated or dropped. **[lattix-view](https://github.com/Accel-Toolkit/lattix-view)** draws those lattices in 3-D on their survey coordinates.
 
 **[IGNIS](https://github.com/Accel-Toolkit/IGNIS)** is a physics model of a filament-driven multicusp H⁻ ion source, from the gas feed to the beam handed to the LEBT. It is calibrated against the source that feeds PIP-II.
+
+## Other tools
 
 Smaller tools from operations and commissioning work:
 
@@ -27,8 +31,6 @@ Smaller tools from operations and commissioning work:
 | 2021 to 2024 | Research Associate, Fermilab |
 | 2019 to 2020 | Guest Scientist, DESY, Zeuthen |
 | 2012 to 2018 | PhD, University of Mumbai (doctoral work at Bhabha Atomic Research Centre) |
-
-I co-authored the final physics design of the PIP-II linac and beam transfer line, and a study of orbit-response measurements in the Fermilab Linac using oscillating correctors.
 
 ## Writing
 
